@@ -1,0 +1,108 @@
+/* Animated Gradient Background */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: linear-gradient(-45deg, #004AAD, #FFD700, #20B2AA, #8A2BE2);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Login/Register Card */
+.login-container {
+    max-width: 420px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border-left: 6px solid #004AAD;
+    animation: fadeSlide 0.5s ease;
+    text-align: center;
+}
+
+/* Toggle Buttons */
+.toggle-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.toggle-btn {
+    padding: 10px 25px;
+    border: none;
+    background: #ccc;
+    color: #222;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 0 5px;
+    border-radius: 8px;
+}
+
+.toggle-btn.active {
+    background: #004AAD;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.toggle-btn:hover { background: #1d4ed8; color: #fff; }
+
+/* Forms */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group { margin-bottom: 20px; text-align: left; }
+.form-group label { font-weight: 600; color: #222; display: block; margin-bottom: 6px; }
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+.form-group input:focus {
+    border-color: #004AAD;
+    box-shadow: 0 0 8px rgba(0,74,173,0.5);
+}
+
+/* Buttons */
+.btn {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #004AAD;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover { background: linear-gradient(45deg, #1d4ed8, #004AAD); }
+
+#message { margin-top: 15px; font-weight: 600; }
+
+/* Animation */
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .login-container { padding: 30px 20px; }
+    .toggle-buttons { flex-direction: column; }
+    .toggle-btn { margin: 5px 0; }
+}

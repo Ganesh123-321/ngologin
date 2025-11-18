@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login - Aartika Foundation</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER START -->
+    <header>
+        <div class="header-inner">
+            <div class="logo-container">
+                <img src="images/logo3.jpg" alt="Aartika Foundation Logo" class="logo" /> 
+                <span class="brand-title">Aartika Social Foundation</span>
+            </div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+            <label for="menu-toggle" class="menu-icon">
+                <i class="fas fa-bars"></i>
+            </label>
+
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="login.html" class="active">Login</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn">
+                            <i class="fas fa-share-alt"></i> Social <i class="fas fa-caret-down"></i>
+                        </a>
+                        <div class="dropdown-content">
+                            <a href="#" class="facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+                            <a href="#" class="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                            <a href="#" class="instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="#donation" class="donate-btn-nav" style="background-color: #004AAD;">
+                            <i class="fas fa-heart"></i> Donate
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- HEADER END -->
+
+    <!-- LOGIN SECTION -->
+    <main class="login-page">
+        <div class="login-container">
+            <h2>User Login / Register</h2>
+
+            <!-- Toggle Buttons -->
+            <div class="toggle-buttons">
+                <button id="showLogin" class="toggle-btn active">Login</button>
+                <button id="showRegister" class="toggle-btn">Register</button>
+            </div>
+
+            <!-- Register Form -->
+            <form id="registerForm" class="auth-form" style="display:none;">
+                <div class="form-group">
+                    <label for="regEmail"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="regEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="regPassword" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn">Register</button>
+            </form>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="logEmail"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="logEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="logPassword"><i class="fas fa-lock"></i> Password</label>
+                    <input type="password" id="logPassword" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+            </form>
+
+            <p id="message"></p>
+        </div>
+    </main>
+
+    <!-- FOOTER START -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <img src="images/logo3.jpg" alt="Aartika Foundation Logo" class="logo" />
+                <span class="brand-title">Aartika Social Foundation</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="aboutus.html">About Us</a>
+                <a href="#donation" class="donate-btn-footer">
+                    <i class="fas fa-heart"></i> Donate
+                </a>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2025 Aartika Social Welfare Foundation. All rights reserved.</p>
+    </footer>
+    <!-- FOOTER END -->
+
+    <script src="login.js"></script>
+</body>
+</html>

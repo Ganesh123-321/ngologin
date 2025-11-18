@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aartika Social Welfare Foundation - Empowering Lives</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo-container">
+        <img src="images/logo3.jpg" alt="Aartika Foundation Logo" class="logo" /> 
+        <span class="brand-title">Aartika Social Foundation</span>
+      </div>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">
+        <i class="fas fa-bars"></i>
+      </label>
+      
+      <nav id="navbar">
+        <ul class="nav-links">
+          <li> <a href="login.html">Login</a></li>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li class="dropdown">
+            <a href="#" class="dropbtn"><i class="fas fa-share-alt"></i> Social <i class="fas fa-caret-down"></i></a>
+            <div class="dropdown-content">
+              <a href="#" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+              <a href="#" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+              <a href="#" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+            </div>
+          </li>
+          <li>
+            <a href="#donation" class="donate-btn-nav" style="background-color: #004AAD;">
+              <i class="fas fa-heart"></i> Donate
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Updated Hero Section with Overlapping Images -->
+  <section class="hero-overlap" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1>Empowering Communities, Transforming Lives</h1>
+        <p>Aartika Social Welfare Foundation is dedicated to creating sustainable change through education, skill development, and community support programs.</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">15K+</span>
+            <span class="stat-text">Lives Impacted</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">120+</span>
+            <span class="stat-text">Communities</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">85%</span>
+            <span class="stat-text">Success Rate</span>
+          </div>
+        </div>
+        <a href="#about-us" class="cta-button">Learn More</a>
+      </div>
+      <div class="hero-images">
+        <div class="main-image">
+          <img src="images/ngo1.jpg" alt="Community Engagement" onerror="this.onerror=null;this.src='https://placehold.co/600x500/1d4403/ffffff?text=Community+Engagement';" />
+          <div class="image-caption">Community Outreach</div>
+        </div>
+        <div class="overlap-image top-left">
+          <img src="images/world.jpg" alt="Skill Training" onerror="this.onerror=null;this.src='https://placehold.co/300x250/004AAD/ffffff?text=Skill+Training';" />
+          <div class="image-caption">Skill Development</div>
+        </div>
+        <div class="overlap-image bottom-right">
+          <img src="images/naturehd.jpg" alt="Support Initiatives" onerror="this.onerror=null;this.src='https://placehold.co/300x250/ff5722/ffffff?text=Health+Support';" />
+          <div class="image-caption">Health Initiatives</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Video Hero Section --- -->
+  <section class="video-hero">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="videos/ngo-video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay"></div>
+    <div class="video-content">
+      <h1>Empowering Communities, Changing Lives</h1>
+      <p>At Aartika Social Welfare Foundation, we bring education, healthcare, and skill development to underserved communities.</p>
+      <a href="#donation" class="video-cta-button">Donate Now <i class="fas fa-heart"></i></a>
+    </div>
+  </section>
+
+
+  <section class="ngo-section" id="about-us">
+    <div class="ngo-container">
+      <div class="ngo-image">
+        <img src="images/gallery8.jpg" alt="Empowering Women"
+          onerror="this.onerror=null;this.src='https://placehold.co/550x350/004AAD/ffffff?text=Women+Empowerment';" />
+      </div>
+      <div class="ngo-content">
+        <h2>Empowering Women through Skill Development</h2>
+        <p>
+          Aartika Social Welfare Foundation is committed to empowering women by providing them with essential skills and resources to become self-reliant. 
+        </p>
+        <p>
+          The sewing machines distributed through this program help women start small tailoring businesses and gain economic independence. 
+        </p>
+        <p>
+          Together, we are building a stronger, inclusive society where every woman has the opportunity to learn, earn, and lead with dignity.
+        </p>
+        <a href="#" class="section-btn">Our Programs <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ngo-event">
+    <div class="ngo-container">
+      <div class="ngo-text">
+        <h2>Community Awareness and Financial Literacy</h2>
+        <p>
+          Our NGO conducts awareness sessions for women on self-employment and financial independence, empowering them to take charge of their future.
+        </p>
+        <p>
+          These programs provide essential financial literacy knowledge, helping participants make informed decisions and achieve sustainable growth in their lives.
+        </p>
+        <a href="#" class="section-btn">Join Our Events <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="ngo-image">
+        <img src="images/gallery12.jpg" alt="Women Awareness Program" 
+          onerror="this.onerror=null;this.src='https://placehold.co/500x350/11ac32/ffffff?text=Awareness+Program';" />
+      </div>
+    </div>
+  </section>
+
+<!-- for the images with slogan  -->
+  <section class="ngo-gallery">
+    <h2>Our Work & Mission</h2>
+
+    <div class="gallery-container">
+
+        <!-- Image 1 -->
+        <div class="gallery-item">
+            <img src="images/uplash.jpg" alt="Helping Hands">
+            <p class="slogan">Your small help can bring a big smile.</p>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="gallery-item">
+            <img src="images/education.jpg" alt="Child Education">
+            <p class="slogan">Education for every child, hope for every family.</p>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="gallery-item">
+            <img src="images/tree3.jpg" alt="Tree Plantation">
+            <p class="slogan">Stronger communities begin with listening, learning, and working together.</p>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="gallery-item">
+            <img src="images/cummunity.jpg" alt="Community Development">
+            <p class="slogan">Together we can uplift communities.</p>
+        </div>
+
+    </div>
+</section>
+
+  <!-- Impact Section -->
+  <section class="impact-section">
+    <div class="impact-container">
+      <h2>Our Impact Areas</h2>
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-female"></i>
+          </div>
+          <h3>Women Empowerment</h3>
+          <p>Providing skill development and resources for women to achieve financial independence.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Education</h3>
+          <p>Creating educational opportunities for underprivileged children and adults.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+          <h3>Healthcare</h3>
+          <p>Ensuring access to basic healthcare services and health awareness programs.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-seedling"></i>
+          </div>
+          <h3>Sustainability</h3>
+          <p>Promoting environmental awareness and sustainable community practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="images/logo3.jpg" alt="Aartika Foundation Logo" class="logo" />
+        <span class="brand-title">Aartika Social Foundation</span>
+      </div>
+      <div class="footer-links">
+        <a href="login.html">Login</a>
+        <a href="#hero">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="#donation" class="donate-btn-footer"><i class="fas fa-heart"></i> Donate</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <p class="footer-copy">
+      &copy; 2025 Aartika Social Welfare Foundation. All rights reserved.
+    </p>
+  </footer>
+
+  <script>
+    // Mobile Menu - The CSS now handles the basic toggle using the checkbox `:checked` pseudo-class
+    // This script is still useful for changing the hamburger icon to a close icon (and vice-versa)
+    const toggleCheckbox = document.getElementById('menu-toggle');
+    const menuIcon = document.querySelector('.menu-icon i');
+
+    toggleCheckbox.addEventListener('change', () => {
+      if (toggleCheckbox.checked) {
+        menuIcon.classList.remove('fa-bars');
+        menuIcon.classList.add('fa-times'); // Using times (X) for close
+      } else {
+        menuIcon.classList.remove('fa-times');
+        menuIcon.classList.add('fa-bars');
+      }
+    });
+
+    // Close menu when a link is clicked (on mobile)
+    document.querySelectorAll('.nav-links a').forEach(item => {
+      item.addEventListener('click', () => {
+        if (window.innerWidth <= 800) { // Using 800px based on your media query
+          toggleCheckbox.checked = false;
+          menuIcon.classList.remove('fa-times');
+          menuIcon.classList.add('fa-bars');
+        }
+      });
+    });
+
+    // Animation for impact cards on scroll
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Observe impact cards
+    document.querySelectorAll('.impact-card').forEach(card => {
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(20px)';
+      card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>

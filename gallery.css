@@ -1,0 +1,219 @@
+/* ===== GALLERY SECTION ===== */
+.gallery-section {
+  padding: 80px 20px;
+  background-color: #f8e8a4;
+  min-height: 80vh;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.gallery-header h2 {
+  color: #004AAD;
+  font-size: 2.8rem;
+  font-weight: 800;
+  position: relative;
+  display: inline-block;
+}
+
+.gallery-header h2:after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(90deg, #11ac32, #004AAD);
+  border-radius: 2px;
+}
+
+.gallery-header p {
+  color: #333;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 10px auto 0 auto;
+  line-height: 1.6;
+}
+
+/* ===== GALLERY CONTAINER ===== */
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.gallery-item {
+  flex: 1;
+  min-width: 280px;
+  max-width: 350px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-12px) rotateZ(-1deg);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.3);
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.6s ease;
+}
+
+.gallery-item:hover .image-container img {
+  transform: scale(1.15) rotateZ(-1deg);
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+.gallery-item:hover .image-overlay {
+  opacity: 1;
+}
+
+.overlay-content h3 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+  font-weight: 800;
+}
+
+.overlay-content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ===== GALLERY CTA ===== */
+.gallery-cta {
+  text-align: center;
+  margin-top: 60px;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #004AAD, #11ac32);
+  border-radius: 15px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.gallery-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-cta p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  color: #004AAD;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  background: #ffd700;
+  color: #004AAD;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .gallery-row { flex-direction: column; align-items: center; }
+  .gallery-item { max-width: 400px; width: 100%; }
+  .gallery-header h2 { font-size: 2.2rem; }
+  .gallery-header p { font-size: 1.1rem; }
+  .image-container { height: 220px; }
+}
+
+@media (max-width: 600px) {
+  .gallery-section { padding: 50px 15px; }
+  .gallery-header h2 { font-size: 1.8rem; }
+  .gallery-header p { font-size: 1rem; }
+  .gallery-cta { padding: 30px 15px; }
+  .gallery-cta p { font-size: 1.1rem; }
+  .image-container { height: 200px; }
+}
+
+/*  ===== FOOTER ===== */ 
+footer {
+  background-color: #0c5f8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1100px) {
+  .gallery-row {
+    gap: 20px;
+  }
+  
+  .gallery-item {
+    min-width: 280px;
+  }
+}
+
+@media (max-width: 900px) {
+  .gallery-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .gallery-item {
+    max-width: 400px;
+    width: 100%;
+  }
+  
+  .gallery-header h2 {
+    font-size: 2.2rem;
+  }
+}
